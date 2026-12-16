@@ -17,6 +17,8 @@ python build.py
 python tests/test_all.py pictures   # needs playwright
 ```
 
+`sh publish.sh` does the same by hand, without GitHub Actions.
+
 A source that fails changes nothing: the last good data stays, and the page shows its date.
 
 ## Sources
