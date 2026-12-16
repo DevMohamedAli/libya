@@ -222,7 +222,7 @@ for g in groups:
         f'<li><a href="{e(l["url"])}">{e(l["name"])}</a><span>{e(l["what"])}</span><small>{e(l["by"])}{"" if works.get(l["url"], 1) else "، <b>ما ردّش في آخر فحص</b>"}</small></li>' for l in g['links']) + '</ul>'
     find += [(l['name'], l['by'], l['url']) for l in g['links']]
 page('services', 'خدمات المواطن', f'{len(procs) + len(dawlati) + 2} خدمة: شهادات، جواز، بطاقة، معاشات، فتح محل، جمارك. الأوراق والخطوات والرسوم.',
-     f'{len(procs) + len(dawlati) + 2} خدمة. الأوراق والخطوات والرسوم لكل وحدة، وحاسبات تخدم هني.', body + '</section>', None, f'المعاملات من <a href="https://ejraat.gov.ly/">بوابة إجراءات</a>، والشهادات من <a href="https://dawlati.gov.ly/">منصة دولتي</a>. ما نطلبو منك رقم وطني ولا أي بيانات. نفحصو الروابط كل يوم، وآخر فحص كان {when(checked)}.')
+     f'{len(procs) + len(dawlati) + 2} خدمة. الأوراق والخطوات والرسوم لكل وحدة، وحاسبات تشتغل هني.', body + '</section>', None, f'المعاملات من <a href="https://ejraat.gov.ly/">بوابة إجراءات</a>، والشهادات من <a href="https://dawlati.gov.ly/">منصة دولتي</a>. ما نطلبو منك رقم وطني ولا أي بيانات. نفحصو الروابط كل يوم، وآخر فحص كان {when(checked)}.')
 
 # ---- data for developers ----
 shutil.copy(HERE / 'data/libya.sqlite', OUT / 'data/libya.sqlite')
